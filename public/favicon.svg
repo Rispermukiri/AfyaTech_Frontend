@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title">
+  <title id="title">AfyaTech</title>
+  <rect width="48" height="48" rx="10" fill="#0f766e"/>
+  <path fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4" d="M14.5 17.8c2.8-4.1 8.5-3.3 9.5 1.6 1-4.9 6.7-5.7 9.5-1.6 3.1 4.6-.7 10.2-9.5 16.1-8.8-5.9-12.6-11.5-9.5-16.1Z"/>
+  <path fill="none" stroke="#9cf2e8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8" d="M11 25h7l2.5-5.2 4 10.4 2.9-5.2H37"/>
+</svg>
